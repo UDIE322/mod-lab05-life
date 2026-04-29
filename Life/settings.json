@@ -1,0 +1,9 @@
+{
+  "Width": 50,
+  "Height": 20,
+  "CellSize": 1,
+  "LiveDensity": 0.3,
+  "DelayMs": 100,
+  "SaveFile": "Data/save.txt",
+  "LoadFile": ""
+}
